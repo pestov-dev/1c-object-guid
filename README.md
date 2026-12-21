@@ -8,7 +8,7 @@
 
 Актуальная версия: [последний релиз](https://github.com/pestov-dev/1c-object-guid/releases/latest).
 
-Файл обработки: [`Получение_уникального_идентификатора.epf`](https://github.com/pestov-dev/1c-object-guid/releases/download/v1.0/Получение_уникального_идентификатора.epf)
+Файл обработки: [`1c-object-guid.epf`](https://github.com/pestov-dev/1c-object-guid/releases/download/v1.0/1c-object-guid.epf)
 
 Публикация на Инфостарте: [Получение GUID объекта и поиск объекта по GUID](https://infostart.ru/1c/reports/2883566/).
 
